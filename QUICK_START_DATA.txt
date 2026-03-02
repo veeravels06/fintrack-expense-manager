@@ -1,0 +1,82 @@
+===============================================
+FINTRACK - QUICK START DATA
+===============================================
+
+Open http://localhost:8080 and enter this data:
+
+===============================================
+STEP 1: CREATE USER
+===============================================
+Username: john_doe
+Email: john.doe@gmail.com
+→ Click "Create User"
+→ Remember User ID (should be 1)
+
+===============================================
+STEP 2: CREATE CATEGORIES
+===============================================
+All categories use User ID: 1
+
+Category 1:
+  Name: Food
+  Description: Food and dining expenses
+
+Category 2:
+  Name: Travel
+  Description: Transportation and travel costs
+
+Category 3:
+  Name: Shopping
+  Description: Shopping and retail purchases
+
+→ Click "Create Category" for each
+→ Click "View My Categories" to see IDs
+
+===============================================
+STEP 3: ADD EXPENSES
+===============================================
+All expenses use User ID: 1
+
+Expense 1:
+  Category ID: 1
+  Amount: 500
+  Description: Lunch at restaurant
+  Date: 2026-03-01
+
+Expense 2:
+  Category ID: 1
+  Amount: 1200
+  Description: Grocery shopping
+  Date: 2026-03-02
+
+Expense 3:
+  Category ID: 2
+  Amount: 2500
+  Description: Flight ticket
+  Date: 2026-03-03
+
+Expense 4:
+  Category ID: 2
+  Amount: 150
+  Description: Uber ride
+  Date: 2026-03-04
+
+Expense 5:
+  Category ID: 3
+  Amount: 3500
+  Description: New shoes
+  Date: 2026-03-05
+
+→ Click "Add Expense" for each
+
+===============================================
+STEP 4: CALCULATE BUDGET
+===============================================
+User ID: 1
+Month: 3
+Year: 2026
+→ Click "Get Analysis"
+
+Expected Total: ₹7,850.00
+
+===============================================

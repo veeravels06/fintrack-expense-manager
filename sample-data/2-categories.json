@@ -1,0 +1,32 @@
+[
+  {
+    "userId": 1,
+    "name": "Food",
+    "description": "Food and dining expenses"
+  },
+  {
+    "userId": 1,
+    "name": "Travel",
+    "description": "Transportation and travel costs"
+  },
+  {
+    "userId": 1,
+    "name": "Shopping",
+    "description": "Shopping and retail purchases"
+  },
+  {
+    "userId": 1,
+    "name": "Entertainment",
+    "description": "Movies, games, and entertainment"
+  },
+  {
+    "userId": 1,
+    "name": "Utilities",
+    "description": "Electricity, water, internet bills"
+  },
+  {
+    "userId": 1,
+    "name": "Healthcare",
+    "description": "Medical and health expenses"
+  }
+]
